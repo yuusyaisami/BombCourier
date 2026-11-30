@@ -363,3 +363,19 @@ AI Coding Agent向けの作業規約は [`Agents.md`](Agents.md) を参照して
 ## Author
 
 - GitHub: [@yuusyaisami](https://github.com/yuusyaisami)
+
+## コード量（LOC）
+
+2026-11-30時点の既定ブランチを対象に、Git管理下のソースファイルを `cloc 1.98` で集計しました。空行・コメント行、Markdown、設定・データ、UnityのScene/Prefab/Asset/`.meta`、バイナリは除外しています。`.shader` はShaderLabとしてHLSL構文解析器で計測しています。
+
+| 言語 | コード行数 |
+| --- | ---: |
+| C# | 120,460 |
+| HLSL | 3,931 |
+| ShaderLab | 5,140 |
+| PowerShell | 300 |
+| HTML | 222 |
+| JavaScript | 29 |
+| CSS | 24 |
+
+※LOCはコード行数であり、処理ステップ数と一致するものではありません。
